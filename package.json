@@ -1,0 +1,14 @@
+{
+  "name": "global-market-discord-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AWS Lambda-based Discord global market bot",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/interactions/handler.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
